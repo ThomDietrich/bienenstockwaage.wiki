@@ -23,6 +23,11 @@ Der kombinierte Messbereich der Platte beträgt theoretisch 0..200kg.
 Der Mikrocontroller arbeitet mit der offenen Tasmota-Firmware und ist über WLAN in das Heimnetzwerk eingebunden.
 Die Spannungsversorgung erfolgt mittels USB-Steckernetzteil.
 
+Weiterführende Links:
+- https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all
+- https://circuitjournal.com/img/articles/10_50kg_load_cell/HX711_4x50kg_load_cell_diagram.jpg?v=19
+- https://www.thingiverse.com/thing:4594801
+
 **Vorteil:** geringer Preis, Material ca. 25EUR bei Verwendung einer Möbelspanplatte
 
 **Nachteil:** Der Bienenstock steht direkt auf der Waageplatte. Bei nach unten offener Zarge sammelt sich dort das Gemüll. Die Platte ist für den Außeneinsatz ungeeignet.
@@ -32,9 +37,8 @@ Die Spannungsversorgung erfolgt mittels USB-Steckernetzteil.
 Die Weiterverarbeitung der bereitgestellten Messungen ist vielfach möglich.
 Im folgenden beschreiben wir die von uns genutzt Lösung.
 
-Die Bienenstockwaagen sind in die Heimautomatisierungs-Lösung "Home Assistant" eingebunden.
-Damit kann über Internet auf alle Informationen auch unterwegs zugegriffen werden und Push-Meldungen können abgesetzt werden.
-Die Heimautomatisierung läuft auf einem Minicomputer Raspberry Pi.
+Die Bienenstockwaagen sind in die Heimautomatisierungslösung "Home Assistant" auf einem Mini-Computer "Raspberry Pi" eingebunden.
+Als Technologie zur Datenübertragung kommt das von Tasmota und Home Assistant unterstützte Protokoll MQTT.
 
 Folgende Informationen und Meldungen werden momentan für alle Bienenstockwaagen bereitgestellt:
 - Gewicht, aktuell und über die letzten 24 Stunden (graphisch)
